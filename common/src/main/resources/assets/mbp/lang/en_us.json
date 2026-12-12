@@ -1,0 +1,27 @@
+{
+  "key.category.mbp.mod_keybing_title": "KT's Multi Block Picker",
+  "key.mbp.palette_modifier_key": "Block Picker Key",
+  "text.mbp.config.title": "KT's Multi Block Picker",
+  "text.mbp.config.category.general": "General",
+  "text.mbp.config.option.number_suggestions": "Number of Selection",
+  "text.mbp.config.option.number_suggestions.tooltip": "Number of blocks that can be in the selection screen. Min:3 Max:9",
+  "text.mbp.config.option.modifier_keybind": "Block Palette Picker Keybind",
+
+  "text.mbp.config.option.prefer_full_cubes": "Prefer Full Cubes",
+  "text.mbp.config.option.prefer_full_cubes.tooltip": "Prefers full cubes over other types of blocks",
+
+  "text.mbp.config.option.use_gradient": "Use Gradients",
+
+  "text.mbp.config.option.enable_mod": "Enable Mod",
+
+  "text.mbp.config.option.diversity": "Block Diversity",
+  "text.mbp.config.option.diversity.tooltip": "How divers can the block selection be. Closer to 0 means less variety. Closer to 1 means more variety",
+
+  "text.mbp.config.option.max_dissimilarity": "Max Block Dissimilarity",
+  "text.mbp.config.option.max_dissimilarity.tooltip": "The max dissimilarity the selections can have. Lower means stricter. Min: 0.1 Max: 1.5",
+
+  "text.mbp.config.option.creative_blocks": "Use All Blocks for Creative",
+
+  "text.mbp.config.option.number_rings": "Numbers of Ring",
+  "text.mbp.config.option.number_rings.tooltip": "How many rings can the suggestions can have. Min: 1 Max: 5"
+}

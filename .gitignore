@@ -1,0 +1,37 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea/*
+!.idea/scopes
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+runs
+
+fabric/run
+fabric/build
+fabric/.gradle
+neoforge/run
+neoforge/build
+neoforge/.gradle
+common/run
+common/build
+common/.gradle
+build-logic/run
+build-logic/build
+build-logic/.gradle
