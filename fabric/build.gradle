@@ -22,6 +22,7 @@ modrinth {
     gameVersions = [property("minecraft_version").toString()]
     loaders = ["fabric", "quilt"]
     changelog = rootProject.file("CHANGELOG.md").text
+    environment = "client"
 
 }
 tasks.named('sourcesJar', Jar) {

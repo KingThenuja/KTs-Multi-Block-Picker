@@ -101,10 +101,8 @@ public record BlockProfile(
             Block block = state.getBlock();
             String id = BuiltInRegistries.BLOCK.getKey(block).toString();
 
-            // Read the block's PNG straight from the resource manager (respects resource packs).
             NativeImage img = loadTexture(id);
             if (img == null) return null;
-            // first frame of animated strips
             int size = Math.min(img.getWidth(), img.getHeight());
             int[] pixels = new int[size * size];
             for (int y = 0; y < size; y++) {

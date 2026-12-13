@@ -22,7 +22,7 @@ import java.util.*;
 
 public final class GradientManager {
     private static final Path CONFIG_DIR = FabricLoader.getInstance().getConfigDir().resolve("KT's Multi Block Picker");
-    private static final Path GRADIENTS_FILE = CONFIG_DIR.resolve("blockwheel_gradients.json");
+    private static final Path GRADIENTS_FILE = CONFIG_DIR.resolve("saved_gradients.json");
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Map<String, List<String>> GRADIENTS = new LinkedHashMap<>();
     private static boolean isLoaded = false;
@@ -40,7 +40,7 @@ public final class GradientManager {
             Map<String, List<String>> data = GSON.fromJson(r, new TypeToken<Map<String, List<String>>>() {}.getType());
             if (data != null) GRADIENTS.putAll(data);
         } catch (IOException | RuntimeException e) {
-            System.err.println("[BlockWheel] Could not read gradients: " + e);
+            System.err.println("[KtsMultiBlockPicker] Could not read gradients: " + e);
         }
     }
 
@@ -48,7 +48,7 @@ public final class GradientManager {
         try (Writer writer = Files.newBufferedWriter(GRADIENTS_FILE)) {
             GSON.toJson(GRADIENTS, writer);
         } catch (IOException e) {
-            System.err.println("[BlockWheel] Could not save gradients: " + e);
+            System.err.println("[KtsMultiBlockPicker] Could not save gradients: " + e);
         }
     }
 

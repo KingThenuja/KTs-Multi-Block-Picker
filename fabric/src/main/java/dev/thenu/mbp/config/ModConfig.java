@@ -16,6 +16,7 @@ public class ModConfig {
     public boolean enableMod = true;
     public boolean creativeUsesAllBlocks = true;
     public int numberOfRings = 1;
+    public boolean showLogs = false;
 
     public boolean isModifierPressed() {
         KeyMapping km = MultiBlockPickerClient.MODIFIER_KEY;

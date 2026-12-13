@@ -1,6 +1,7 @@
 package dev.thenu.mbp.client.gui.screen;
 
 import dev.thenu.mbp.config.ModConfig;
+import dev.thenu.mbp.config.ModConfigManager;
 import dev.thenu.mbp.core.picker.HumanPicker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -274,9 +275,7 @@ public class PickWheelScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics) {
-        int mouseX = graphics.mouseX();
-        int mouseY = graphics.mouseY();
+    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
         int centerX = width / 2;
         int centerY = height / 2;
 
@@ -370,7 +369,9 @@ public class PickWheelScreen extends Screen {
             ItemStack stackToGive = candidate.stack().copy();
             inventory.setItem(targetHotbarSlot, stackToGive);
             minecraft.gameMode.handleCreativeModeItemAdd(stackToGive, 36 + targetHotbarSlot);
-            LOGGER.info("Gave {} in hotbar slot {}", stackToGive.getHoverName().getString(), targetHotbarSlot);
+            if (ModConfigManager.CONFIG.showLogs) {
+                LOGGER.info("Gave {} in hotbar slot {}", stackToGive.getHoverName().getString(), targetHotbarSlot);
+            }
             return;
         }
 
