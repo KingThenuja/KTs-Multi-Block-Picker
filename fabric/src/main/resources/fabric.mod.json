@@ -2,17 +2,17 @@
     "schemaVersion": 1,
     "id": "${mod_id}",
     "version": "${version}",
-    "name": "${mod_name}",
+    "name": "KT's Multi Block Picker",
     "description": "${description}",
     "authors": [
         "${mod_author}"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+        "homepage": "https://modrinth.com/mod/kts-multi-block-picker/",
+        "source": "https://github.com/KingThenuja/KTs-Multi-Block-Picker"
     },
     "license": "${license}",
-    "icon": "${mod_id}.png",
+    "icon": "icon.png",
     "environment": "client",
     "entrypoints": {
         "main": [
@@ -32,7 +32,8 @@
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
         "minecraft": "~${minecraft_version}",
-        "java": ">=${java_version}"
+        "java": ">=${java_version}",
+        "cloth-config": ">=${cloth_config_version}"
     },
     "suggests": {
         "another-mod": "*"

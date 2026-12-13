@@ -17,7 +17,7 @@ public final class GradientCommands {
 
     public static void register() {
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) ->
-                dispatcher.register(ClientCommands.literal("blockwheel")
+                dispatcher.register(ClientCommands.literal("KtsMultiBlockPicker")
                         .then(ClientCommands.literal("toggle").executes(ctx -> {
                             ModConfig cfg = ModConfigManager.CONFIG;
                             cfg.enableMod = !cfg.enableMod;
@@ -80,6 +80,6 @@ public final class GradientCommands {
 
     private static void say(String msg) {
         var mc = Minecraft.getInstance();
-        if (mc.player != null) mc.player.sendSystemMessage(Component.literal("[BlockWheel] " + msg));
+        if (mc.player != null) mc.player.sendSystemMessage(Component.literal("[KtsMultiBlockPicker] " + msg));
     }
 }

@@ -22,7 +22,7 @@ import java.util.*;
 
 public final class GradientManager {
     private static final Path CONFIG_DIR = FMLPaths.CONFIGDIR.get().resolve("KT's Multi Block Picker");
-    private static final Path GRADIENTS_FILE = CONFIG_DIR.resolve("blockwheel_gradients.json");
+    private static final Path GRADIENTS_FILE = CONFIG_DIR.resolve("saved_gradients.json");
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Map<String, List<String>> GRADIENTS = new LinkedHashMap<>();
     private static boolean isLoaded = false;

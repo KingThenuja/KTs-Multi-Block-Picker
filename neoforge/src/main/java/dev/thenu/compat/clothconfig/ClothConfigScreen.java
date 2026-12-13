@@ -75,6 +75,11 @@ public class ClothConfigScreen {
                 .setSaveConsumer(v -> config.maxDissimilarity = v)
                 .build());
 
+        general.addEntry(entryBuilder.startBooleanToggle(Component.translatable("text.mbp.config.option.show_logs"), config.showLogs)
+                .setDefaultValue(false)
+                .setSaveConsumer(v -> config.showLogs = v)
+                .build());
+
         return builder.build();
     }
 }

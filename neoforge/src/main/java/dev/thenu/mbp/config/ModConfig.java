@@ -3,7 +3,6 @@ package dev.thenu.mbp.config;
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.thenu.mbp.MultiBlockPickerClient;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.client.Minecraft;
 
 public class ModConfig {
 
@@ -16,6 +15,7 @@ public class ModConfig {
     public boolean enableMod = true;
     public boolean creativeUsesAllBlocks = true;
     public int numberOfRings = 1;
+    public boolean showLogs = false;
 
     public boolean isModifierPressed() {
         KeyMapping km = MultiBlockPickerClient.MODIFIER_KEY;

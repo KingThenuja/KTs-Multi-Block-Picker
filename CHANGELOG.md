@@ -1,8 +1,8 @@
-## Official release of KT's Multi Block Picker 's 26.4 version
+## Official release of KT's Multi Block Picker 's 26.3 version
 
 ### *Supported versions:*
 
-- 26.4
+- 26.3
 
 ### *Supported loaders:*
 

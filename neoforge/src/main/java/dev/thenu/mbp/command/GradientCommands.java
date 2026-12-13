@@ -1,5 +1,6 @@
 package dev.thenu.mbp.command;
 
+import com.mojang.brigadier.arguments.StringArgumentType;
 import dev.thenu.mbp.config.ModConfig;
 import dev.thenu.mbp.config.ModConfigManager;
 import dev.thenu.mbp.core.picker.gradient.GradientManager;
@@ -21,7 +22,7 @@ public final class GradientCommands {
     @SubscribeEvent
     public static void onRegisterClientCommands(RegisterClientCommandsEvent event) {
         event.getDispatcher().register(
-                Commands.literal("blockwheel")
+                Commands.literal("KtsMultiBlockPicker")
                         .then(Commands.literal("toggle").executes(context -> {
                             ModConfig config = ModConfigManager.CONFIG;
                             config.enableMod = !config.enableMod;
@@ -29,7 +30,7 @@ public final class GradientCommands {
                             sendMessage("Block wheel " + (config.enableMod ? "enabled" : "disabled") + ".");
                             return 1;
                         }))
-                        /*.then(Commands.literal("gradient")
+                        .then(Commands.literal("gradient")
                                 .then(Commands.literal("list").executes(context -> {
                                     var gradients = GradientManager.all();
                                     if (gradients.isEmpty()) {
@@ -78,7 +79,7 @@ public final class GradientCommands {
                                                             ? "No gradient named '" + name + "'."
                                                             : String.join("  >  ", blockIds));
                                                     return 1;
-                                                }))))*/
+                                                }))))
         );
     }
 
