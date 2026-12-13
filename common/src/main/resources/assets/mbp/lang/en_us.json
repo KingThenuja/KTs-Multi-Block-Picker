@@ -23,5 +23,7 @@
   "text.mbp.config.option.creative_blocks": "Use All Blocks for Creative",
 
   "text.mbp.config.option.number_rings": "Numbers of Ring",
-  "text.mbp.config.option.number_rings.tooltip": "How many rings can the suggestions can have. Min: 1 Max: 5"
+  "text.mbp.config.option.number_rings.tooltip": "How many rings can the suggestions can have. Min: 1 Max: 5",
+
+  "text.mbp.config.option.show_logs": "Show logs in the console"
 }
